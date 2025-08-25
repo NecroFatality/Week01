@@ -16,6 +16,14 @@ function( myRequest, myResponse) {
         mytext = " ACCESS DENIED"
      } 
 
+     if ( myRequest.url === '/1234'){
+        mytext = "I know this one!..5678!..right?"
+     } 
+
+     if ( myRequest.url === '/whatisthemusicoflife?'){
+        mytext = "Silence, my brother."
+     } 
+
      myResponse.writeHead( 200, {"Content-Type": "text/plain"} );
 
      myResponse.end( mytext + "\n");
