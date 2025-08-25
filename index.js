@@ -26,7 +26,7 @@ function( myRequest, myResponse) {
 
      myResponse.writeHead( 200, {"Content-Type": "text/plain"} );
 
-     myResponse.end( mytext + "\n");
+     myResponse.end( mytext + "\n" + "hi ethan");
 }
 
 );
